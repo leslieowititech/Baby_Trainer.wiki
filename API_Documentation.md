@@ -29,3 +29,10 @@ A logged in user can `GET` any Feeds available in the database:
 | `/api/feeds` | `GET` | request all feeds records |
 | `/api/feeds/:user_id/:baby_id/` | `GET` | request all feeds owned by a specific baby|
 | `/api/feeds/:user_id/:baby_id/:id` | `GET` | request a single feed by the id number |
+
+A logged in user can `POST`, `PUT`, or `DELETE` only Feeds owned by the same user:
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/feeds/` | `POST` | create a new feed |
+| `/api/feeds/:user_id/:baby_id/:id` | `PUT` | edit the feed with the id |
+| `/api/feeds/:user_id/:baby_id/:id` | `DELETE` | delete the feed with the id |
