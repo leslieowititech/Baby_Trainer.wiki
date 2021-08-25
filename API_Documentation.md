@@ -30,12 +30,28 @@ A logged in user can `GET` any Feeds available in the database:
 | `/api/feeds/:baby_id/` | `GET` | request all feeds owned by a specific baby|
 | `/api/feeds/:baby_id/:id` | `GET` | request a single feed by the id number |
 
-A logged in user can `POST`, `PUT`, or `DELETE` only Feeds owned by the same user:
+A logged-in user can `POST`, `PUT`, or `DELETE` only Feeds owned by the same user:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/feeds/` | `POST` | create a new feed |
 | `/api/feeds/:baby_id/:id` | `PUT` | edit the feed with the id |
 | `/api/feeds/:baby_id/:id` | `DELETE` | delete the feed with the id |
+
+## Sleep          
+A logged-in user can `GET` any Sleep data available in the database:
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/sleep` | `GET` | request all sleep records |
+| `/api/sleep/:baby_id/` | `GET` | request all sleep data owned by a specific baby|
+| `/api/sleep/:baby_id/:id` | `GET` | request a single sleep record by the id number |
+
+A logged-in user can `POST`, `PUT`, or `DELETE` only sleep records owned by the same user:
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/sleep/` | `POST` | create a new sleep schedule |
+| `/api/sleep/:baby_id/:id` | `PUT` | edit the sleep record with the id |
+| `/api/sleep/:baby_id/:id` | `DELETE` | delete the sleep schedule with the id |
+
 
 ## Users
 | Path | HTTP Verb | Description |
