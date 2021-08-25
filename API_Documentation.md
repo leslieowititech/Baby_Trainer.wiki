@@ -1,0 +1,15 @@
+# API-Routes
+
+**Goal**: _Choose a couple of API Routes to implement._
+
+To make a REST API request you may combine a URL with an HTTP method `GET`, `POST`, `PUT`, or `DELETE`. Logged in users may only `POST`, `PUT`, `DELETE` owned Lists and Tasks, which are dynamically rendered AJAX requests. Any verification will be validated with session authentication.
+
+## Routes to implement
+
+| Resources |
+| -------- |
+| 1. [Home](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#home) |
+| 2. [Feed](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#feed) |
+| 3. [Sleep](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#sleep) |
+| 4. [Diaper](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#diapers) |
+| 5. [Users](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#users) |
