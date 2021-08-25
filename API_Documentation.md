@@ -37,6 +37,15 @@ A logged-in user can `POST`, `PUT`, or `DELETE` only Feeds owned by the same use
 | `/api/feeds/:baby_id/:id` | `PUT` | edit the feed with the id |
 | `/api/feeds/:baby_id/:id` | `DELETE` | delete the feed with the id |
 
+## Charts          
+A logged-in user can `GET` any Chart data available in the database:
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/charts` | `GET` | request all chart records |
+| `/api/chrts/:feed_id/` | `GET` | request all feed chart data owned by a specific baby|
+| `/api/chrts/:sleep_id/` | `GET` | request all sleep chart data owned by a specific baby|
+| `/api/chrts/:diaper_id/` | `GET` | request all diaper chart data owned by a specific baby|
+
 
 ## Diaper          
 A logged-in user can `GET` any Diaper data available in the database:
