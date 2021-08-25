@@ -16,6 +16,14 @@
 | birthday | timestamp | NOT NULL| |
 | user_id | integer | NOT NULL | FK |
 
+## Charts 
+| column name | data type | details | key |
+| ----------- | --------- | ------- | --- |
+| id | integer | NOT NULL | PK |
+| feed_id | integer | NOT NULL | FK |
+| diaper_id | integer | NOT NULL| FK |
+| sleep_id | integer | NOT NULL | FK |
+
 ### SQLAlchemy Associations
 - `Babies` belongs to many `Users`
 - `Users` has many `Babies`
