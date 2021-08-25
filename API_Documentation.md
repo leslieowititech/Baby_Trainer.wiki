@@ -42,3 +42,16 @@ A logged in user can `POST`, `PUT`, or `DELETE` only Feeds owned by the same use
 | ---- | --------- | ----------- |
 | `/api/users` | `GET` | request all users |
 | `/api/users/:id` | `GET` | request a specific user|
+
+## Babies
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/babies` | `GET` | request all babies |
+| `/api/babies/:id` | `GET` | request a specific baby|
+
+A logged in user can `POST`, `PUT`, or `DELETE` only Babies owned by the same user:
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/babies/` | `POST` | create a new baby |
+| `/api/babies/:id` | `PUT` | edit the baby with the id |
+| `/api/babies/:id` | `DELETE` | delete the feed with the id |
