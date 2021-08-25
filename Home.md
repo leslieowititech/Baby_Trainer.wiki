@@ -1,6 +1,8 @@
 # Welcome to the Baby Trainer wiki!
 A full-stack application inspired by [Glow Baby: Newborn Tracker Log](https://apps.apple.com/us/app/glow-baby-newborn-tracker-log/id1077177456).
 
+Link to [Wireframes](https://www.figma.com/file/RcUYzlK9bKiwLpMhvBloBe/Baby_Trainer?node-id=0%3A1)
+
 ##  Technologies
 List of technologies used in this project
 [Technologies](https://github.com/leslieowititech/Baby_Trainer/wiki/Technologies)
