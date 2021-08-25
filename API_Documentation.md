@@ -13,4 +13,5 @@ To make a REST API request you may combine a URL with an HTTP method `GET`, `POS
 | 3. [Sleep](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#sleep) |
 | 4. [Diaper](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#diapers) |
 | 5. [Users](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#users) |
-| 5. [Charts](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#charts) |
+| 6. [Charts](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#charts) |
+| 7. [Babies](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#babies) |
