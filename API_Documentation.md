@@ -42,9 +42,9 @@ A logged-in user can `GET` any Chart data available in the database:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/charts` | `GET` | request all chart records |
-| `/api/chrts/:feed_id/` | `GET` | request all feed chart data owned by a specific baby|
-| `/api/chrts/:sleep_id/` | `GET` | request all sleep chart data owned by a specific baby|
-| `/api/chrts/:diaper_id/` | `GET` | request all diaper chart data owned by a specific baby|
+| `/api/charts/:feed_id/` | `GET` | request all feed chart data owned by a specific baby|
+| `/api/charts/:sleep_id/` | `GET` | request all sleep chart data owned by a specific baby|
+| `/api/charts/:diaper_id/` | `GET` | request all diaper chart data owned by a specific baby|
 
 
 ## Diaper          
