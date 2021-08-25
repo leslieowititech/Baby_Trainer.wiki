@@ -36,3 +36,9 @@ A logged in user can `POST`, `PUT`, or `DELETE` only Feeds owned by the same use
 | `/api/feeds/` | `POST` | create a new feed |
 | `/api/feeds/:user_id/:baby_id/:id` | `PUT` | edit the feed with the id |
 | `/api/feeds/:user_id/:baby_id/:id` | `DELETE` | delete the feed with the id |
+
+## Users
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/users` | `GET` | request all users |
+| `/api/users/:id` | `GET` | request a specific user|
