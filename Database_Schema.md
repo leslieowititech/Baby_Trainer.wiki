@@ -24,9 +24,6 @@
 | diaper_id | integer | NOT NULL| FK |
 | sleep_id | integer | NOT NULL | FK |
 
-### SQLAlchemy Associations
-- `Babies` belongs to many `Users`
-- `Users` has many `Babies`
 
 
 ## Feeds
