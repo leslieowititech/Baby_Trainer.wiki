@@ -15,3 +15,17 @@ To make a REST API request you may combine a URL with an HTTP method `GET`, `POS
 | 5. [Users](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#users) |
 | 6. [Charts](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#charts) |
 | 7. [Babies](https://github.com/leslieowititech/Baby_Trainer/wiki/API_Documentation#babies) |
+
+## Home
+A user can `GET` the splash page:
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/` | `GET` | gets the splash page |
+
+## Feed          
+A logged in user can `GET` any Feeds available in the database:
+| Path | HTTP Verb | Description |
+| ---- | --------- | ----------- |
+| `/api/feeds` | `GET` | request all feeds records |
+| `/api/feeds/:user_id/:baby_id/` | `GET` | request all feeds owned by a specific baby|
+| `/api/feeds/:user_id/:baby_id/:id` | `GET` | request a single feed by the id number |
