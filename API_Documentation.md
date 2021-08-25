@@ -23,7 +23,7 @@ A user can `GET` the splash page:
 | `/api/` | `GET` | gets the splash page |
 
 ## Feed          
-A logged in user can `GET` any Feeds available in the database:
+A logged-in user can `GET` any Feeds available in the database:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/feeds` | `GET` | request all feeds records |
@@ -37,8 +37,9 @@ A logged-in user can `POST`, `PUT`, or `DELETE` only Feeds owned by the same use
 | `/api/feeds/:baby_id/:id` | `PUT` | edit the feed with the id |
 | `/api/feeds/:baby_id/:id` | `DELETE` | delete the feed with the id |
 
+
 ## Diaper          
-A logged in user can `GET` any Diaper data available in the database:
+A logged-in user can `GET` any Diaper data available in the database:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/diapers` | `GET` | request all diaper logs records |
@@ -80,7 +81,7 @@ A logged-in user can `POST`, `PUT`, or `DELETE` only sleep records owned by the 
 | `/api/babies` | `GET` | request all babies |
 | `/api/babies/:id` | `GET` | request a specific baby|
 
-A logged in user can `POST`, `PUT`, or `DELETE` only Babies owned by the same user:
+A logged-in user can `POST`, `PUT`, or `DELETE` only Babies owned by the same user:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/babies/` | `POST` | create a new baby |
