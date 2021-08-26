@@ -53,14 +53,14 @@ A logged-in user can `GET` any Diaper data available in the database:
 | ---- | --------- | ----------- |
 | `/api/diapers` | `GET` | request all diaper logs records |
 | `/api/diapers/:baby_id/` | `GET` | request all diaper logs owned by a specific baby|
-| `/api/diapers/:baby_id/:id` | `GET` | request a single diaper log by the id number |
+| `/api/diapers/:id` | `GET` | request a single diaper log by the id number |
 
 A logged-in user can `POST`, `PUT`, or `DELETE` only diaper logs owned by the same user:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/diapers/` | `POST` | create a new feed |
-| `/api/diapers/:baby_id/:id` | `PUT` | edit the diaper log with the id |
-| `/api/diapers/:baby_id/:id` | `DELETE` | delete the diaper log with the id |
+| `/api/diapers/:id` | `PUT` | edit the diaper log with the id |
+| `/api/diapers/:id` | `DELETE` | delete the diaper log with the id |
 
 ## Sleep          
 A logged-in user can `GET` any Sleep data available in the database:
@@ -68,14 +68,14 @@ A logged-in user can `GET` any Sleep data available in the database:
 | ---- | --------- | ----------- |
 | `/api/sleep` | `GET` | request all sleep records |
 | `/api/sleep/:baby_id/` | `GET` | request all sleep data owned by a specific baby|
-| `/api/sleep/:baby_id/:id` | `GET` | request a single sleep record by the id number |
+| `/api/sleep/:id` | `GET` | request a single sleep record by the id number |
 
 A logged-in user can `POST`, `PUT`, or `DELETE` only sleep records owned by the same user:
 | Path | HTTP Verb | Description |
 | ---- | --------- | ----------- |
 | `/api/sleep/` | `POST` | create a new sleep schedule |
-| `/api/sleep/:baby_id/:id` | `PUT` | edit the sleep record with the id |
-| `/api/sleep/:baby_id/:id` | `DELETE` | delete the sleep schedule with the id |
+| `/api/sleep/:id` | `PUT` | edit the sleep record with the id |
+| `/api/sleep/:id` | `DELETE` | delete the sleep schedule with the id |
 
 
 ## Users
