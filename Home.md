@@ -3,7 +3,7 @@ A full-stack application inspired by [Glow Baby: Newborn Tracker Log](https://ap
 
 Link to [Wireframes](https://www.figma.com/file/RcUYzlK9bKiwLpMhvBloBe/Baby_Trainer?node-id=0%3A1)
 
-Link to [Live site](https://baby-trainer-backup.herokuapp.com/)
+Link to [Live Site](https://baby-trainer.herokuapp.com/home)
 
 ##  Technologies
 List of technologies used in this project
