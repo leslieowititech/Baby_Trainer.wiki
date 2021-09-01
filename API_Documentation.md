@@ -28,7 +28,7 @@ A logged-in user can `GET` any Feeds available in the database:
 | ---- | --------- | ----------- |
 | `/api/feeds` | `GET` | request all feeds records |
 | `/api/feeds/:baby_id/` | `GET` | request all feeds owned by a specific baby|
-| `/api/feeds/:id` | `GET` | request a single feed by the id number |
+| `/api/feeds/fed/:id` | `GET` | request a single feed by the id number |
 
 A logged-in user can `POST`, `PUT`, or `DELETE` only Feeds owned by the same user:
 | Path | HTTP Verb | Description |
@@ -53,7 +53,7 @@ A logged-in user can `GET` any Diaper data available in the database:
 | ---- | --------- | ----------- |
 | `/api/diapers` | `GET` | request all diaper logs records |
 | `/api/diapers/:baby_id/` | `GET` | request all diaper logs owned by a specific baby|
-| `/api/diapers/:id` | `GET` | request a single diaper log by the id number |
+| `/api/diapers/change/:id` | `GET` | request a single diaper log by the id number |
 
 A logged-in user can `POST`, `PUT`, or `DELETE` only diaper logs owned by the same user:
 | Path | HTTP Verb | Description |
